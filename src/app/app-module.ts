@@ -3,10 +3,12 @@ import { BrowserModule } from '@angular/platform-browser';
 
 import { AppRoutingModule } from './app-routing-module';
 import { App } from './app';
+import { Product } from './components/product/product';
 
 @NgModule({
   declarations: [
-    App
+    App,
+    Product
   ],
   imports: [
     BrowserModule,
