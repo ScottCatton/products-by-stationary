@@ -16,5 +16,6 @@ export class Products {
 
   getProducts(): IProduct[] {
     return this.productsArray;
+    //http GET if DB
   }
 }
